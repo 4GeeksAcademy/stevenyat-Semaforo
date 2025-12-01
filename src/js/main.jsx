@@ -10,8 +10,9 @@ import '../styles/index.css'
 
 // components
 import Home from './components/Home';
+const root = ReactDOM.createRoot(document.querySelector('#root'));
 
-ReactDOM.createRoot(document.getElementById('root')).render(
+root.render(
   <React.StrictMode>
     <Home/>
   </React.StrictMode>,
